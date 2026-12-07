@@ -32,6 +32,33 @@
     <loc>https://fighthubbasingstoke.co.uk/faq.html</loc>
     <priority>0.7</priority>
   </url>
+  <!-- blog:start -->
+  <url>
+    <loc>https://fighthubbasingstoke.co.uk/blog/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fighthubbasingstoke.co.uk/blog/ash-lloyd-white-collar-to-professional-bkb/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fighthubbasingstoke.co.uk/blog/beginners-guide-k1-kickboxing-basingstoke/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fighthubbasingstoke.co.uk/blog/can-boxing-and-kickboxing-help-you-lose-weight/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fighthubbasingstoke.co.uk/blog/dan-kelly-competitive-boxing-basingstoke/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <!-- blog:end -->
   <url>
     <loc>https://fighthubbasingstoke.co.uk/classes.html</loc>
     <priority>0.8</priority>
